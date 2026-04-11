@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>THE PROJECT HUB BARDOLI</title>
+
+<style>
+body{
+margin:0;
+font-family:Arial;
+background:#0a0f1c;
+color:white;
+}
+
+header{
+text-align:center;
+padding:40px;
+background:linear-gradient(90deg,#0f2027,#203a43,#2c5364);
+}
+
+h1{
+color:#00eaff;
+}
+
+.btn{
+background:#00eaff;
+color:black;
+padding:10px 20px;
+text-decoration:none;
+border-radius:5px;
+}
+
+.projects{
+padding:20px;
+text-align:center;
+}
+
+.card{
+display:inline-block;
+background:#111;
+margin:10px;
+padding:15px;
+border-radius:10px;
+width:250px;
+cursor:pointer;
+}
+
+.card img{
+width:100%;
+border-radius:10px;
+}
+
+.details{
+display:none;
+padding:20px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>THE PROJECT HUB BARDOLI</h1>
+<p>Innovative School, College & Engineering Projects – Ready & Custom Made</p>
+<a href="https://wa.me/917600741059" class="btn">📞 Order on WhatsApp</a>
+</header>
+
+<div class="projects">
+
+<div class="card" onclick="show('p1')">
+<img src="parking.jpg">
+<h3>Smart Parking Barrier</h3>
+<p>₹2700</p>
+</div>
+
+<div class="card" onclick="show('p2')">
+<img src="iot.jpg">
+<h3>Home Automation (ESP32)</h3>
+<p>₹4000</p>
+</div>
+
+<div class="card" onclick="show('p3')">
+<img src="elevator.jpg">
+<h3>Elevator Parking System</h3>
+<p>₹4500</p>
+</div>
+
+<div class="card" onclick="show('p4')">
+<img src="room.jpg">
+<h3>Room Control System</h3>
+<p>₹2200</p>
+</div>
+
+</div>
+
+<!-- DETAILS -->
+
+<div id="p1" class="details">
+<h2>Smart Parking Barrier</h2>
+<p>IR sensor से gate auto open/close होता है</p>
+<a href="https://wa.me/917600741059" class="btn">Order Now</a>
+</div>
+
+<div id="p2" class="details">
+<h2>Home Automation</h2>
+<p>Mobile से light/fan control</p>
+<a href="https://wa.me/917600741059" class="btn">Order Now</a>
+</div>
+
+<div id="p3" class="details">
+<h2>Elevator Parking</h2>
+<p>Multi-floor smart parking system</p>
+<a href="https://wa.me/917600741059" class="btn">Order Now</a>
+</div>
+
+<div id="p4" class="details">
+<h2>Room Control</h2>
+<p>Person entry/exit से auto ON/OFF</p>
+<a href="https://wa.me/917600741059" class="btn">Order Now</a>
+</div>
+
+<script>
+function show(id){
+document.querySelectorAll('.details').forEach(d=>d.style.display='none');
+document.getElementById(id).style.display='block';
+window.scrollTo(0,document.body.scrollHeight);
+}
+</script>
+
+</body>
+</html>
